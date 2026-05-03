@@ -4,7 +4,10 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            //PROBLEMA 1, EJEMPLO
+            //string resultado = ProductHelper.ObtenerEtiquetaProducto(6821, "Aceite Marolio", 2.300m);
+            //Console.WriteLine(resultado);
+
         }
     }
 }
