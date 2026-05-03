@@ -12,6 +12,14 @@
             //Console.WriteLine("1: " + p2.CrearResumenVenta(101, "Monitor", 0, 150000));
             //Console.WriteLine("2: " + p2.CrearResumenVenta(102, "Teclado", -1, 100));
             //Console.WriteLine("2: " + p2.CrearResumenVenta(102, "Celular", 7, 5000));
+            //PROBLEMA 3
+            //int num = 7;
+            //Product producto = new Product { Descripcion = "Original" };
+            //Problema3 p3 = new Problema3();
+            //string resultado = p3.CompararCopias(num, producto);
+            //Console.WriteLine("Resultado del método: " + resultado);
+            //Console.WriteLine($"Variable 'num': {num} (No hubo cambio.)");
+            //Console.WriteLine($"Variable 'producto': {producto.Descripcion} (Hubo cambios.)");
 
         }
     }
