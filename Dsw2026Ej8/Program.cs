@@ -30,6 +30,12 @@
             //Console.WriteLine($"Caso 3 (5, 50, -2): {res3}");
             //double res4 = p4.CalcularPromedio(null, null, null);
             //Console.WriteLine($"Caso 4 (null, null, null): {res4}");
+            //PROBLEMA 5
+            //Problema5 p5 = new Problema5();
+            //Sale minorista = new RetailSale { Importe = 15000 };
+            //Console.WriteLine($"Venta Minorista: {p5.ObtenerImporteFinal(minorista)}");
+            //Sale mayorista = new WholesaleSale { Importe = 2000 };
+            //Console.WriteLine($"Venta Mayorista: {p5.ObtenerImporteFinal(mayorista)}");
         }
     }
 }
