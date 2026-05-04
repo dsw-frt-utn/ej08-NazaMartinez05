@@ -36,6 +36,12 @@
             //Console.WriteLine($"Venta Minorista: {p5.ObtenerImporteFinal(minorista)}");
             //Sale mayorista = new WholesaleSale { Importe = 2000 };
             //Console.WriteLine($"Venta Mayorista: {p5.ObtenerImporteFinal(mayorista)}");
+            // PROBLEMA 6
+            //Problema6 p6 = new Problema6();
+            //string ejemplo = "ab 123 x ";
+            //Console.WriteLine($"Original: '{ejemplo}'");
+            //Console.WriteLine($"Normalizado: {p6.NormalizarCodigoProducto(ejemplo)}");
+            //Console.WriteLine($"null: {p6.NormalizarCodigoProducto(null)}");
         }
     }
 }
