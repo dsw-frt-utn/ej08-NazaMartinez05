@@ -20,7 +20,16 @@
             //Console.WriteLine("Resultado del método: " + resultado);
             //Console.WriteLine($"Variable 'num': {num} (No hubo cambio.)");
             //Console.WriteLine($"Variable 'producto': {producto.Descripcion} (Hubo cambios.)");
-
+            //PROBLEMA 4
+            //Problema4 p4 = new Problema4();
+            //double res1 = p4.CalcularPromedio(8, 10, 6);
+            //Console.WriteLine($"Caso 1 (8, 10, 6): {res1}"); 
+            //double res2 = p4.CalcularPromedio(7, null, 9);
+            //Console.WriteLine($"Caso 2 (7, null, 9): {res2}");
+            //double res3 = p4.CalcularPromedio(5, 50, -2);
+            //Console.WriteLine($"Caso 3 (5, 50, -2): {res3}");
+            //double res4 = p4.CalcularPromedio(null, null, null);
+            //Console.WriteLine($"Caso 4 (null, null, null): {res4}");
         }
     }
 }
